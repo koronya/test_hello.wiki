@@ -1,0 +1,7 @@
+custom footer...
+
+----
+
+[[Home]]
+
+----
