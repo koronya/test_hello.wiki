@@ -32,3 +32,5 @@ Welcome to the test_hello wiki!
     * 용어 2-1
 
 [미생성 문서](https://github.com/koronya/test_hello/wiki/미생성문서)
+
+[[미생성문서2]]
